@@ -129,11 +129,8 @@ a:hover { color: var(--copper-dark); }
   padding: 72px 0 36px;
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 36px;
-  align-items: center;
+.hero .wrap {
+  max-width: 46rem;
 }
 
 .eyebrow {
@@ -191,17 +188,12 @@ h3 { font-size: 22px; }
 }
 .btn-secondary:hover { border-color: var(--ink); color: var(--ink); }
 
-.hero-card, .card, .info-panel, .legal {
+.card, .info-panel, .legal {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
-
-.hero-card { padding: 28px; }
-.hero-card dl { margin: 0; display: grid; gap: 16px; }
-.hero-card dt { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; }
-.hero-card dd { margin: 4px 0 0; font-weight: 700; }
 
 .section { padding: 42px 0; }
 .section-head { margin-bottom: 24px; max-width: 46rem; }
@@ -308,6 +300,9 @@ h3 { font-size: 22px; }
 }
 .footer-links a { color: var(--muted); text-decoration: none; }
 
+.footer-email { margin-top: 6px; }
+.footer-email a { color: var(--teal); text-decoration: none; font-weight: 700; }
+
 .note {
   margin-top: 16px;
   padding: 14px 16px;
@@ -318,7 +313,7 @@ h3 { font-size: 22px; }
 }
 
 @media (max-width: 900px) {
-  .hero-grid, .product-hero, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .product-hero, .grid-3, .grid-2 { grid-template-columns: 1fr; }
   .menu-toggle { display: inline-flex; }
   .nav-links {
     display: none;

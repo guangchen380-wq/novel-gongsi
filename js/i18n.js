@@ -16,14 +16,6 @@ window.SITE_I18N = {
     heroLead: "Gaomi Zhiyi Space AI Technology Studio builds and sells focused software products. Our first released product is MacroKarte, an Excel diagnostic tool that inspects workbooks locally in the browser.",
     heroPrimary: "View products",
     heroSecondary: "Contact us",
-    factCompany: "Legal name",
-    factCompanyValue: "高密市智译空间人工智能科技工作室",
-    factDomain: "Official domain",
-    factDomainValue: "noveltide.com",
-    factAddress: "Registered address",
-    factAddressValue: "Room 16, Building 22, No. 1257 Changfeng Street, Mishui Subdistrict, Gaomi, Shandong 261500, China",
-    factEmail: "Business email",
-    factEmailValue: "contact@noveltide.com",
     sectionWhyTitle: "What this company does",
     sectionWhyLead: "We develop software for real office and operational tasks, then sell those products through dedicated product websites.",
     why1Title: "Product company",
@@ -95,7 +87,7 @@ window.SITE_I18N = {
     terms5Title: "5. Contact",
     terms5Text: "Questions about these terms can be sent to contact@noveltide.com.",
     footerCopy: "© 2026 高密市智译空间人工智能科技工作室. All rights reserved.",
-    footerDomain: "noveltide.com"
+    footerEmail: "Business email"
   },
   zh: {
     brandName: "高密市智译空间人工智能科技工作室",
@@ -114,14 +106,6 @@ window.SITE_I18N = {
     heroLead: "高密市智译空间人工智能科技工作室从事软件产品的开发与销售。目前已发布的产品是 MacroKarte，一款在浏览器本地诊断 Excel 工作簿的工具。",
     heroPrimary: "查看产品",
     heroSecondary: "联系我们",
-    factCompany: "法定名称",
-    factCompanyValue: "高密市智译空间人工智能科技工作室",
-    factDomain: "官方域名",
-    factDomainValue: "noveltide.com",
-    factAddress: "注册地址",
-    factAddressValue: "山东省潍坊市高密市密水街道长丰街1257号22幢16号商业，邮编 261500",
-    factEmail: "商务邮箱",
-    factEmailValue: "contact@noveltide.com",
     sectionWhyTitle: "公司业务",
     sectionWhyLead: "我们开发面向办公和实际业务场景的软件，并通过独立产品网站进行销售。",
     why1Title: "软件产品公司",
@@ -193,7 +177,7 @@ window.SITE_I18N = {
     terms5Title: "5. 联系方式",
     terms5Text: "条款相关问题请发送至 contact@noveltide.com。",
     footerCopy: "© 2026 高密市智译空间人工智能科技工作室。保留所有权利。",
-    footerDomain: "noveltide.com"
+    footerEmail: "商务电子邮件"
   },
   ja: {
     brandName: "高密市智訳空間人工知能科技工作室",
@@ -212,14 +196,6 @@ window.SITE_I18N = {
     heroLead: "高密市智译空间人工智能科技工作室はソフトウェア製品の開発と販売を行っています。現在公開中の製品は、ブラウザ内で Excel ブックを診断する MacroKarte です。",
     heroPrimary: "製品を見る",
     heroSecondary: "お問い合わせ",
-    factCompany: "法定名称",
-    factCompanyValue: "高密市智译空间人工智能科技工作室",
-    factDomain: "公式ドメイン",
-    factDomainValue: "noveltide.com",
-    factAddress: "登記住所",
-    factAddressValue: "中国山東省濰坊市高密市密水街道長豊街1257号22棟16号商業、郵便番号 261500",
-    factEmail: "ビジネスメール",
-    factEmailValue: "contact@noveltide.com",
     sectionWhyTitle: "事業内容",
     sectionWhyLead: "オフィス業務や実務向けのソフトウェアを開発し、専用の製品サイトで販売します。",
     why1Title: "ソフトウェア企業",
@@ -291,6 +267,6 @@ window.SITE_I18N = {
     terms5Title: "5. 連絡先",
     terms5Text: "本規約に関するお問い合わせは contact@noveltide.com までご連絡ください。",
     footerCopy: "© 2026 高密市智译空间人工智能科技工作室. All rights reserved.",
-    footerDomain: "noveltide.com"
+    footerEmail: "ビジネスメール"
   }
 };
